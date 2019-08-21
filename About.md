@@ -16,15 +16,16 @@ The platform should cater for both the deceased donation and live donation and t
 * Recommendations to Medical Rep
 
 **Donor details **
+
 Organs supported for donation are:
-* Cornea(Pranathi)
-* Kidneys(Akhila)
-* Liver(Ishwarya)
-* Blood(Magnolia)
-* Platelets(Tejaswini)
-* Lungs(Lavanya)
-* Heart -(Priyanka)
-* Bone Marrow(Arpita)
+* Cornea
+* Kidneys
+* Liver
+* Blood
+* Platelets
+* Lungs
+* Heart 
+* Bone Marrow
 
 Criteria:
 * Time limit
