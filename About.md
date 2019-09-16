@@ -23,19 +23,19 @@ The study revealed that various socio-cultural factors such as lack of awareness
        Cornea
 
 Any person can donate.
-Eyes must be removed after 4 to 6 hours after death and depending upon the method of preservation,usually, it should be transplanted within 4 days 
+Eyes must be removed after 4 to 6 hours after death and depending upon the method of preservation, usually, it should be transplanted within 4 days 
 Eye donors could be of any age group or sex. People who use spectacles, diabetics, patients with high blood pressure, asthma patients and those without communicable diseases can donate eyes.
 Persons with AIDS, Hepatitis B and C, Rabies, Septicaemia, Acute leukemia (Blood cancer), Tetanus, Cholera, and infectious diseases like Meningitis and Encephalitis cannot donate eyes.
 
 
      Blood
-Donation may be of whole blood, or of specific components directly.  Blood banks often participate in the collection process as well as the procedures that follow it.
+Donation may be of whole blood, or specific components directly.  Blood banks often participate in the collection process as well as the procedures that follow it.
  Identify the blood type:  A, B, AB, or O and the donor's Rh (D) type. 
 
 
 Overall health- The donor must be fit and healthy, and should not be suffering from transmittable diseases.
 Age and weight- The donor must be 18–65 years old and should weigh a minimum of 50 kg.
-The time period between successive blood donations should be more than 3 months.
+The time between successive blood donations should be more than 3 months.
 Individuals under certain conditions are deemed ineligible to donate blood:
 A person who has been tested HIV positive.
 Individuals suffering from ailments like cardiac arrest, hypertension, blood pressure, cancer, epilepsy, kidney ailments, and diabetes.
@@ -49,13 +49,13 @@ Individuals who have undergone major dental procedures or general surgeries in t
 
      Liver
 
-_Living donor_ - donates portion of it. It regrows.
+_Living donor_ - donates a portion of it. It regrows.
 _Age_ - 18 to 60
 a donor ineligible, such as diabetes, certain cancers, kidney or heart disease, substance abuse, hepatitis, and elevated body mass index (BMI).
 
 Deceased donor liver can use for 2 patients
-Deceased donor livers come from people who have died suddenly, usually from an accident or bleed into the brain. These individuals are usually between one and 70 years of age and have been relatively healthy before their death. These people have previously expressed to their families a willingness to donate their organs, or their families have made the decision to donate their organs so that someone else will have a chance to live a better life.
-It isn't necessary to match the donor and recipient for age, sex or race. All donors are screened for hepatitis viruses and the HIV virus. Also, many studies – such as ABO blood type and HLA matching – are performed to ensure that the organs are functioning properly.
+Deceased donor livers come from people who have died suddenly, usually from an accident or bleed into the brain. These individuals are usually between one and 70 years of age and have been relatively healthy before their death. These people have previously expressed to their families a willingness to donate their organs, or their families have decided to donate their organs so that someone else will have a chance to live a better life.
+It isn't necessary to match the donor and recipient for age, sex or race. All donors are screened for hepatitis viruses and HIV. Also, many studies – such as ABO blood type and HLA matching – are performed to ensure that the organs are functioning properly.
 As soon as a deceased donor is declared brain-dead, the liver is removed and placed in sterile fluid similar to fluid in body cells. It is then stored in the refrigerator. The harvested liver needs to be transplanted within 24 hours of recovery. – which is why recipients are often called to the hospital in the middle of the night or at short notice.
 
 
@@ -69,7 +69,7 @@ _Conditions which are needed to be verified:_
 2. Good general health(there should be no evidence of  Blood pressure, diabetes, cancer, kidney disease, heart disease, hepatitis).
 
 _Deceased Donation:_
-Must ensure if the donor is in the same geographic location in order to reduce the time the kidney is outside a human body. No matter how the person died, his or her kidney will only be given to you if it is healthy and likely to work in your body.
+Must ensure if the donor is in the same geographic location to reduce the time the kidney is outside a human body. No matter how the person died, his or her kidney will only be given to you if it is healthy and likely to work in your body.
 Transportation:
 Kidneys could be shipped in a small box containing ordinary ice for periods of up to 30 hours with almost no detectable damage.
  
@@ -119,17 +119,17 @@ abdominal pain or vomiting
 – Not have traveled in the previous 4 months
 to a country with malaria risk
 - Wait 12 months after a tattoo
-- In order to donate blood, a woman must have a hemoglobin level of at least 12.5 g/dL, and a man must have a hemoglobin level of at least 13.0 g/dL. For all donors, the hemoglobin level can be no greater than 20 g/dL.
+- To donate blood, a woman must have a hemoglobin level of at least 12.5 g/dL, and a man must have a hemoglobin level of at least 13.0 g/dL. For all donors, the hemoglobin level can be no greater than 20 g/dL.
 -Acceptable as long as your pulse is no more than 100 and no less than 50
 
 
 **3)Functionalities of the application**
 
 * A donor can register and become a valid donor within a few steps.
-* A donor can get his donor card and download it to prove whether he is valid donor or not.
+* A donor can get his donor card and download it to prove whether he is a valid donor or not.
 * Any individual can search for the organs though he is not registered the difference is he will not get the donor communication details. He will be shown whether the organs are available or not.
 * A receiver can register and he is authorized by the email authentication.
-* Once the receiver is registered he can request for the organs by mentioning the organ needed and the blood group. Once he search then he can view all the recommended donors and if he wants to communicate to donor then he can communicate through chat.
+* Once the receiver is registered he can request for the organs by mentioning the organ needed and the blood group. Once he searches then he can view all the recommended donors and if he wants to communicate to donor then he can communicate through chat.
 * Based on the donor and receiver information graphs are generated dynamically.
 * A donor is given the flexibility of withdrawing the application.
 
@@ -150,10 +150,8 @@ to a country with malaria risk
 * AWS
 
 **Angular 8**
-Angular 8 is a client-side TypeScript based framework which is used to create dynamic web applications. 
-
-     ![Angular 8 ](https://www.google.com/search?q=angular8+logo+images&sxsrf=ACYBGNQ86mCIBSbkOQaXvptbXaDo7j8pCQ:1568641231576&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi2ko37u9XkAhXD8HMBHbp7ChgQ_AUIEigB&biw=1533&bih=752#imgrc=hU5znVA04BFH9M:)    
-         
+Angular 8 is a client-side TypeScript based framework which is used to create dynamic web applications.  
+        
 _Features:_
 Improved Angular CLI Workflow.
 Speed and Performance. 
@@ -168,7 +166,7 @@ Create stand-alone Spring applications.
 Embed Tomcat (no need to deploy WAR files).
 Provide opinionated 'starter' dependencies to simplify your build configuration.
 Automatically configure Spring and 3rd party libraries whenever possible.
-Provide production-ready features such as metrics, health checks and externalized configurationAbsolutely no code generation and no requirement for XML configuration
+Provide production-ready features such as metrics, health checks and externalized configuration no code generation and no requirement for XML configuration
 i) Spring Initializr: 
 Bootstrap the application using Spring Initializr. 
 
@@ -208,7 +206,7 @@ High-Performance Thanks to Native Graph Storage & Processing
 Superb Value for Enterprise and Startup Projects
 
 **MongoDB**
-MongoDB is a general-purpose, document-based, distributed database built for modern application developers and for the cloud era. It stores JSON-like documents. 
+MongoDB is a general-purpose, document-based, distributed database built for modern application developers and the cloud era. It stores JSON-like documents. 
  
 
 **DialogFlow**
@@ -240,7 +238,7 @@ This service is used for registering donors and display their data in the donor 
 This service is used for registering recipients and display their data in the recipient dashboard. All the information about the recipient is stored and fetched from MongoDB using this microservice.
 
 **3. Login **
-This service facilitates both donor and recipient login. As soon as the users login their dashboard is displayed. 
+This service facilitates both donor and recipient login. As soon as the users' log in their dashboard is displayed. 
  
 **4. Search**
 This service facilitates organ search with filters such as blood group for the users. 
