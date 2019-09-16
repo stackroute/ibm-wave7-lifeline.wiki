@@ -27,6 +27,7 @@ Eyes must be removed after 4 to 6 hours after death and depending upon the metho
 Eye donors could be of any age group or sex. People who use spectacles, diabetics, patients with high blood pressure, asthma patients and those without communicable diseases can donate eyes.
 Persons with AIDS, Hepatitis B and C, Rabies, Septicaemia, Acute leukemia (Blood cancer), Tetanus, Cholera, and infectious diseases like Meningitis and Encephalitis cannot donate eyes.
 
+
      Blood
 Donation may be of whole blood, or of specific components directly.  Blood banks often participate in the collection process as well as the procedures that follow it.
  Identify the blood type:  A, B, AB, or O and the donor's Rh (D) type. 
@@ -72,6 +73,7 @@ Must ensure if the donor is in the same geographic location in order to reduce t
 Transportation:
 Kidneys could be shipped in a small box containing ordinary ice for periods of up to 30 hours with almost no detectable damage.
  
+
       BoneMarrow
 
 Age should be  18-44
@@ -80,6 +82,7 @@ Diabetes - should be in control
 no heart diseases
  no major allergies
  no severe kidney or liver diseases
+
 
       Lungs
 
@@ -96,7 +99,6 @@ Current or recent cancer
 Current use of alcohol, tobacco or illegal drugs
 Psychiatric conditions
 History of noncompliance with medical instructions
-
 
 
       Platelets
@@ -125,7 +127,7 @@ to a country with malaria risk
 
 * A donor can register and become a valid donor within a few steps.
 * A donor can get his donor card and download it to prove whether he is valid donor or not.
-* Any individual can search for the organs though he is not registered but the difference is he will not get the donor communication details. He will be shown whether the organs are available or not.
+* Any individual can search for the organs though he is not registered the difference is he will not get the donor communication details. He will be shown whether the organs are available or not.
 * A receiver can register and he is authorized by the email authentication.
 * Once the receiver is registered he can request for the organs by mentioning the organ needed and the blood group. Once he search then he can view all the recommended donors and if he wants to communicate to donor then he can communicate through chat.
 * Based on the donor and receiver information graphs are generated dynamically.
@@ -149,7 +151,9 @@ to a country with malaria risk
 
 **Angular 8**
 Angular 8 is a client-side TypeScript based framework which is used to create dynamic web applications. 
-                  
+
+     ![Angular 8 ](https://www.google.com/search?q=angular8+logo+images&sxsrf=ACYBGNQ86mCIBSbkOQaXvptbXaDo7j8pCQ:1568641231576&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi2ko37u9XkAhXD8HMBHbp7ChgQ_AUIEigB&biw=1533&bih=752#imgrc=hU5znVA04BFH9M:)    
+         
 _Features:_
 Improved Angular CLI Workflow.
 Speed and Performance. 
@@ -233,7 +237,7 @@ Amazon Web Services is a subsidiary of Amazon that provides on-demand cloud comp
 This service is used for registering donors and display their data in the donor dashboard. All the information about the donor is stored and fetched from MongoDB using this microservice. 
 
 **2. Recipient Profile **
-This service is used for registering recipients and display their data in the recipient dashboard. All the information about recipient is stored and fetched from MondoDB using this microservice.
+This service is used for registering recipients and display their data in the recipient dashboard. All the information about the recipient is stored and fetched from MongoDB using this microservice.
 
 **3. Login **
 This service facilitates both donor and recipient login. As soon as the users login their dashboard is displayed. 
