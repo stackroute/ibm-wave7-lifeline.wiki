@@ -279,4 +279,8 @@ Sol:Added jackson-databind dependency in pom.xml.
 
 **Config server**
 1.Unable to fetch the properties from the github url
-Sol:Added spring-cloud-starter-config dependency in pom.xml and the application name in application.properties should match with the file that is in git hub
+Sol:Added spring-cloud-starter-config dependency in pom.xml and the application name in application.properties should match with the file that is in git hub.
+
+**Donor card**
+1.Donor card wasn't downloding.
+Sol:Installed jspdf
