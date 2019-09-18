@@ -260,6 +260,18 @@ Sol:Restarted the system.
 Sol:Modified the java home path.
 3.Sometimes the data wasn't consumed from the producer.
 Sol:This is resolved by giving proper and correct topic names in both producer and consumer.
+4.Issue with running kafka in both systems
+Sol:Changed the advertized listeners in configserver.properties.
+5.Broker may not be available
+Sol.It's because kafka wasn't running properly.
+6.Unable to conver string to object after consuming the data in kafka
+Sol.Used object mapper.
+7.Face issue while single producer producing data to many consumers.
+Sol:Gave different group id's for consumers.
 
+**Login**
+1.Unable to generate the token.
+Sol:Used appropriate autowiring.
 
+**Eureka**
     
