@@ -253,39 +253,40 @@ This service is used to implement private chat rooms for donors and recipients.
 This service is used to generate reports like graphs on the number of registered users (donors & recipients) and the number of organs donated and received using the application. 
 
 **Issues faced**
+
 **KAFKA and ZOOKEEPER**
-1.Kafka and zookeeper wasn't running sometimes
-Sol:Restarted the system.
+1. Kafka and zookeeper wasn't running sometimes
+Sol: Restarted the system.
 2.Some topics weren’t created 
-Sol:Modified the java home path.
-3.Sometimes the data wasn't consumed from the producer.
-Sol:This is resolved by giving proper and correct topic names in both producer and consumer.
-4.Issue with running kafka in both systems
-Sol:Changed the advertized listeners in configserver.properties.
-5.Broker may not be available
-Sol.It's because kafka wasn't running properly.
+Sol: Modified the java home path.
+3. Sometimes the data wasn't consumed from the producer.
+Sol: This is resolved by giving proper and correct topic names in both producer and consumer.
+4. An issue with running kafka in both systems
+Sol: Changed the advertized listeners in configserver.properties.
+5. Broker may not be available
+Sol: It's because kafka wasn't running properly.
 6.Unable to conver string to object after consuming the data in kafka
-Sol.Used object mapper 
+Sol: Used object mapper 
 Example
 ObjectMapper objectMapper = new ObjectMapper();
 Car car = new Car("yellow", "renault");
 objectMapper.writeValue(new File("target/car.json"), car);
-7.Face issue while single producer producing data to many consumers.
-Sol:Gave different group id's for consumers.
+7. Faced issue while single producer producing data to many consumers.
+Sol: Gave different group ids for consumers.
 
 
 **Login**
-1.Unable to generate the token.
-Sol:Used appropriate autowiring.
+1. Unable to generate the token.
+Sol: Used appropriate autowiring.
 
 **Eureka**
-1.Services aren't registered in eureka.
-Sol:Added jackson-databind dependency in pom.xml.   
+1. Services aren't registered in eureka.
+Sol: Added jackson-databind dependency in pom.xml.   
 
 **Config server**
-1.Unable to fetch the properties from the github url
-Sol:Added spring-cloud-starter-config dependency in pom.xml and the application name in application.properties should match with the file that is in git hub.
+1. Unable to fetch the properties from the github url
+Sol: Added spring-cloud-starter-config dependency in pom.xml and the application name in application.properties should match with the file that is in git hub.
 
 **Donor card**
-1.Donor card wasn't downloding.
-Sol:Installed jspdf
+1. Donor card wasn't downloading.
+Sol: Installed jspdf
