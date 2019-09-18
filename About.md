@@ -274,4 +274,9 @@ Sol:Gave different group id's for consumers.
 Sol:Used appropriate autowiring.
 
 **Eureka**
-    
+1.Services aren't registered in eureka.
+Sol:Added jackson-databind dependency in pom.xml.   
+
+**Config server**
+1.Unable to fetch the properties from the github url
+Sol:Added spring-cloud-starter-config dependency in pom.xml and the application name in application.properties should match with the file that is in git hub
