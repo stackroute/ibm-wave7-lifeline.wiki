@@ -252,7 +252,7 @@ This service is used to implement private chat rooms for donors and recipients.
 **7. Reports **
 This service is used to generate reports like graphs on the number of registered users (donors & recipients) and the number of organs donated and received using the application. 
 
-**Issues faced*
+**Issues faced**
 **KAFKA and ZOOKEEPER**
 1.Kafka and zookeeper wasn't running sometimes
 Sol:Restarted the system.
