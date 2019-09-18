@@ -265,9 +265,14 @@ Sol:Changed the advertized listeners in configserver.properties.
 5.Broker may not be available
 Sol.It's because kafka wasn't running properly.
 6.Unable to conver string to object after consuming the data in kafka
-Sol.Used object mapper.
+Sol.Used object mapper 
+Example
+ObjectMapper objectMapper = new ObjectMapper();
+Car car = new Car("yellow", "renault");
+objectMapper.writeValue(new File("target/car.json"), car);
 7.Face issue while single producer producing data to many consumers.
 Sol:Gave different group id's for consumers.
+
 
 **Login**
 1.Unable to generate the token.
