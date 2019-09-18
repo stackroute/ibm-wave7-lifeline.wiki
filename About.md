@@ -289,4 +289,5 @@ Sol: Added spring-cloud-starter-config dependency in pom.xml and the application
 
 **Donor card**
 1. Donor card wasn't downloading.
+
 Sol: Installed jspdf
