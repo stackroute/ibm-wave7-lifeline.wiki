@@ -291,3 +291,14 @@ Sol: Added spring-cloud-starter-config dependency in pom.xml and the application
 1. Donor card wasn't downloading.
 
 Sol: Installed jspdf
+
+**Product backlog:**
+1. As a donor, I should be able to receive a notification when the recipient requests an organ.
+2. As a system, I should be able to get donor info from the external systems
+3. As a user, I should be able to get notification from the system
+4. As a user, I should be able to get notification from the system
+5. As a donor I should be able to connect with the recipient through communication channel
+6. As an admin I should be able to manage the transportation of organs
+7. As a donor/receiver I should be able to manage my insurance policy
+8. As a developer I should be able to demonstrate fraud detection
+9. As a tester I should be able to perform browser compatibility test on the application
